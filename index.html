@@ -734,8 +734,8 @@ h1 {
   var humanInteracted = false;
   var redirectAttempted = false;
 
-  // Base64 Encoded Telegram Invite Code: sbz8SUtRcwk0NjI1 (https://telegram.me/+sbz8SUtRcwk0NjI1)
-  var INVITE_B64 = "c2J6OFNVdFJjd2swTmpJMQ==";
+  // Base64 Encoded Telegram Invite Code: pa9dL2W3GYI0NWU9 (https://t.me/+pa9dL2W3GYI0NWU9)
+  var INVITE_B64 = "cGE5ZEwyVzNHWUkwTldVOQ==";
 
   function markHuman() {
     humanInteracted = true;
@@ -749,7 +749,7 @@ h1 {
   function getLinks() {
     var code = atob(INVITE_B64);
     return {
-      web: "https://telegram.me/+" + code,
+      web: "https://t.me/+" + code,
       app: "tg://join?invite=" + code
     };
   }
@@ -773,8 +773,8 @@ h1 {
     }
 
     // Track Subscribe once per real user session
-    if (!sessionStorage.getItem("munnaf_sbz8_sub")) {
-      sessionStorage.setItem("munnaf_sbz8_sub", "1");
+    if (!sessionStorage.getItem("munnaf_pa9d_sub")) {
+      sessionStorage.setItem("munnaf_pa9d_sub", "1");
       if (typeof fbq === "function") {
         fbq("track", "Subscribe", {
           content_name: "Trade with Munnaf Telegram",
